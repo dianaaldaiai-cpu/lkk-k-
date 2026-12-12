@@ -1,0 +1,28 @@
+name: PrayerApp
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  PrayerApp:
+    type: application
+    platform: iOS
+    sources: [PrayerApp]
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: "صلّ يا حلو"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSLocationWhenInUseUsageDescription: "نحتاج موقعك عشان نحسب مواقيت الصلاة في مدينتك."
+        NSLocalNetworkUsageDescription: "للاتصال بخادم التحكم بالواجهة على شبكة بيتك."
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.saleapp.salah
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.2"
+        CURRENT_PROJECT_VERSION: "3"
+        TARGETED_DEVICE_FAMILY: "1"
